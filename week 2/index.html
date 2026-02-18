@@ -1,0 +1,187 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Refresher - Practical Implementation</title>
+
+<style>
+
+/* =========================
+   CSS PROPERTIES & SELECTORS
+========================= */
+
+/* Universal Selector */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Element Selector */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  line-height: 1.6;
+}
+
+/* ID Selector */
+#main-header {
+  background-color: #0d6efd;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Class Selector */
+.section {
+  padding: 40px;
+  margin: 20px auto;
+  max-width: 1000px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Descendant Selector */
+.section p {
+  margin-top: 10px;
+}
+
+/* =========================
+   TEXT & FONT
+========================= */
+
+.text-demo {
+  font-size: 20px;
+  font-weight: bold;
+  font-style: italic;
+  color: #333;
+  text-transform: uppercase;
+}
+
+/* =========================
+   IMAGES IN CSS
+========================= */
+
+.image-box {
+  width: 100%;
+  height: 200px;
+  background-image: url("https://picsum.photos/1000/400");
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+/* =========================
+   BOX MODEL & PX VS EM
+========================= */
+
+.box-model {
+  margin: 20px;
+  padding: 20px;
+  border: 5px solid #0d6efd;
+  background-color: #e9f2ff;
+}
+
+.px-text {
+  font-size: 16px; /* fixed size */
+}
+
+.em-text {
+  font-size: 1.5em; /* relative size */
+}
+
+/* =========================
+   LAYOUT & FLEXBOX
+========================= */
+
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.flex-item {
+  flex: 1;
+  background: #0d6efd;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+/* =========================
+   RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+  .flex-container {
+    flex-direction: column;
+  }
+
+  body {
+    background-color: #eef2f3;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<header id="main-header">
+  <h1>CSS Refresher Practical Implementation</h1>
+  <p>Using a Previously Designed HTML Webpage</p>
+</header>
+
+<!-- TEXT & FONT -->
+<section class="section">
+  <h2>Text and Font Styling</h2>
+  <p class="text-demo">
+    This demonstrates font styling, weight, size, and text transformation.
+  </p>
+</section>
+
+<!-- IMAGE -->
+<section class="section">
+  <h2>Images in CSS</h2>
+  <p>Below image is applied using CSS background properties:</p>
+  <div class="image-box"></div>
+</section>
+
+<!-- BOX MODEL -->
+<section class="section">
+  <h2>Box Model & PX vs EM</h2>
+
+  <div class="box-model">
+    This box demonstrates margin, padding, and border properties.
+  </div>
+
+  <p class="px-text">This text uses PX (fixed size).</p>
+  <p class="em-text">This text uses EM (relative size).</p>
+</section>
+
+<!-- FLEXBOX -->
+<section class="section">
+  <h2>Layout & Flexbox</h2>
+
+  <div class="flex-container">
+    <div class="flex-item">Flex Item 1</div>
+    <div class="flex-item">Flex Item 2</div>
+    <div class="flex-item">Flex Item 3</div>
+  </div>
+</section>
+
+<!-- RESPONSIVENESS -->
+<section class="section">
+  <h2>Responsiveness</h2>
+  <p>
+    Resize the browser window to see how the flex layout changes 
+    from row to column on smaller screens using media queries.
+  </p>
+</section>
+
+</body>
+</html>
